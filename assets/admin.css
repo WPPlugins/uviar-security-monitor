@@ -62,3 +62,12 @@
 
         .uvscan{background:#10141c;border:1px solid #384150;border-radius:14px;color:#e9edf5;padding:19px}.uvscan *{box-sizing:border-box}.uvscan h2,.uvscan h3{color:#f7f7f8}.uvscan h2{font-size:26px;margin:0}.uvscan h3{font-size:18px;margin:0 0 10px}.uvscan p{color:#c1c9d5;line-height:1.55}.uvscan-head{display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap}.uvscan-head p{margin:6px 0}.uvscan-badge,.uvscan-label{color:#e7c478;border:1px solid #9a762f;background:#332a1b;border-radius:20px;padding:6px 10px;font-size:12px}.uvscan-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px;margin:18px 0}.uvscan-choice,.uvscan-panel{background:#1a222e;border:1px solid #46505e;border-radius:11px;padding:18px}.uvscan-choice:first-child{border-color:#d5a746;background:linear-gradient(140deg,#3c301b,#1a222e 75%)}.uvscan-symbol{display:block;font-size:29px;color:#e6ba56;margin-bottom:9px}.uvscan-choice p{min-height:72px}.uvscan-disabled{opacity:.75}.uvscan-disabled .uvscan-label{background:#27303c;border-color:#657080;color:#c9d1de}.uvscan-actions{display:flex;gap:10px;flex-wrap:wrap;margin:18px 0}.uvscan-actions form{margin:0!important}.uvscan-primary,.uvscan-secondary{border:1px solid #d8ab4b;border-radius:8px;padding:12px 16px;cursor:pointer;font-weight:700}.uvscan-primary{background:#e7b84f;color:#171717}.uvscan-secondary{background:#283240;color:#f5e7c8}.uvscan-bottom{display:grid;grid-template-columns:1fr 1fr;gap:14px}.uvscan-panel ul{padding-left:0;list-style:none}.uvscan-panel li{padding:8px 0;border-bottom:1px solid #354050;color:#dce3eb}.uvscan-panel li span{color:#62d99a}.uvscan-panel code{color:#e8c881;background:#29313c;overflow-wrap:anywhere}.uvscan-event{padding:10px 0;border-bottom:1px solid #384351;display:flex;flex-direction:column;gap:4px}.uvscan-event strong{font-size:12px;color:#e8c881}.uvscan-event span{color:#e0e6ee;overflow-wrap:anywhere}.uvscan-caution{font-size:12px!important;color:#c6b7a1!important}@media(max-width:900px){.uvscan-grid{grid-template-columns:1fr}.uvscan-choice p{min-height:0}.uvscan-bottom{grid-template-columns:1fr}}@media(max-width:600px){.uvscan{padding:12px}.uvscan-actions form,.uvscan-actions button{width:100%}}
         
+
+/* Keep the file baseline reset button within its panel on narrow screens. */
+.uviar-security-wrap .uvsettings-tools[data-uv-tools="files"] input[type="submit"] {
+    box-sizing: border-box;
+    max-width: 100%;
+    white-space: normal;
+    height: auto;
+    line-height: 1.5;
+}

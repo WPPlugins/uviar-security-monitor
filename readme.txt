@@ -4,7 +4,7 @@ Tags: security, monitoring, login, file integrity
 Requires at least: 5.8
 Tested up to: 7.1
 Requires PHP: 7.4
-Stable tag: 1.0.2
+Stable tag: 1.0.3
 License: GPLv2 or later
 License URI: https://www.gnu.org/licenses/gpl-2.0.html
 
@@ -51,6 +51,9 @@ Yes. WP-Cron depends on site activity or an external trigger. The scheduled time
 The plugin does not store login passwords or IP addresses for failed login events. Log entries may contain timestamps and WordPress administrator user IDs. If email alerts are enabled, messages are sent to the configured, verified alert email address (or the WordPress administration email address if no custom address is configured). No external UVIAR API is used for scans or reports.
 
 == Changelog ==
+= 1.0.3 =
+* Fixes the file baseline reset button overflowing its settings panel on narrow screens.
+
 = 1.0.0 =
 * Initial public release candidate with file-change monitoring, login events, administrator alerts, event history, and manual and scheduled scans.
 

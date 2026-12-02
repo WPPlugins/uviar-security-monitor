@@ -1,0 +1,1454 @@
+
+msgid ""
+msgstr ""
+"Project-Id-Version: PROJECT VERSION\n"
+"Report-Msgid-Bugs-To: EMAIL@ADDRESS\n"
+"POT-Creation-Date: 2026-11-30 08:52+0000\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language: nl_NL\n"
+"Language-Team: nl_NL <LL@li.org>\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=utf-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Generated-By: Babel 2.18.0\n"
+
+msgid "Overview"
+msgstr "Overzicht"
+
+msgid "Event log"
+msgstr "Logboek"
+
+msgid "Settings"
+msgstr "Instellingen"
+
+msgid "Help"
+msgstr "Handleiding"
+
+msgid "General"
+msgstr "Algemeen"
+
+msgid "Login security"
+msgstr "Inlogbeveiliging"
+
+msgid "Users"
+msgstr "Gebruikers"
+
+msgid "File integrity"
+msgstr "Bestandscontrole"
+
+msgid "Notifications"
+msgstr "Meldingen"
+
+msgid "Performance"
+msgstr "Prestaties"
+
+msgid "Advanced"
+msgstr "Geavanceerd"
+
+msgid "Security dashboard for your WordPress website"
+msgstr "Beveiligingsdashboard voor je WordPress-website"
+
+msgid "Security dashboard"
+msgstr "Beveiligingsdashboard"
+
+msgid "Security monitor active"
+msgstr "Beveiligingsmonitor actief"
+
+msgid "Critical"
+msgstr "Kritiek"
+
+msgid "Warnings"
+msgstr "Waarschuwingen"
+
+msgid "Warning"
+msgstr "Waarschuwing"
+
+msgid "Information"
+msgstr "Informatie"
+
+msgid "Total"
+msgstr "Totaal"
+
+msgid "Active theme"
+msgstr "Actief thema"
+
+msgid "Active plugins"
+msgstr "Actieve plugins"
+
+msgid "PHP version"
+msgstr "PHP-versie"
+
+msgid "◉ Website information"
+msgstr "◉ Website-informatie"
+
+msgid "◎ Last recorded scan"
+msgstr "◎ Laatste geregistreerde scan"
+
+msgid "⌁ Recent activity"
+msgstr "⌁ Recente activiteiten"
+
+msgid "♧ Security features"
+msgstr "♧ Beveiligingsfuncties"
+
+msgid "⚡ Quick actions"
+msgstr "⚡ Snelle acties"
+
+msgid "View scans"
+msgstr "Bekijk scans"
+
+msgid "View full event log"
+msgstr "Bekijk volledig logboek"
+
+msgid "Go to file integrity scan"
+msgstr "Nu naar bestandscontrole"
+
+msgid "View event log"
+msgstr "Logboek bekijken"
+
+msgid "Open settings"
+msgstr "Instellingen openen"
+
+msgid "Save settings"
+msgstr "Instellingen opslaan"
+
+msgid "⚙ General settings"
+msgstr "⚙ Algemene instellingen"
+
+msgid "Monitor status"
+msgstr "Monitorstatus"
+
+msgid "● Active"
+msgstr "● Actief"
+
+msgid "Security level"
+msgstr "Beveiligingsniveau"
+
+msgid "Dashboard display"
+msgstr "Dashboardweergave"
+
+msgid "Default"
+msgstr "Standaard"
+
+msgid "♙ Login security"
+msgstr "♙ Inlogbeveiliging"
+
+msgid "♙ Users"
+msgstr "♙ Gebruikers"
+
+msgid "▤ File integrity"
+msgstr "▤ Bestandscontrole"
+
+msgid "Alert after failed attempts"
+msgstr "Waarschuwing na aantal pogingen"
+
+msgid "Measurement window (minutes)"
+msgstr "Meetperiode (minuten)"
+
+msgid "Alert cooldown (minutes)"
+msgstr "Afkoelperiode voor meldingen (minuten)"
+
+msgid "Administrator monitor"
+msgstr "Beheerdersmonitor"
+
+msgid "Test email delivery"
+msgstr "Test e-mailverzending"
+
+msgid "Send test email"
+msgstr "Verstuur testmail"
+
+msgid "File baseline"
+msgstr "Bestandsreferentie"
+
+msgid "Manual check"
+msgstr "Handmatige controle"
+
+msgid "Scan now"
+msgstr "Nu scannen"
+
+msgid "◉ Scans"
+msgstr "◉ Scans"
+
+msgid "Quick file integrity scan"
+msgstr "Snelle bestandscontrole"
+
+msgid "Full scan"
+msgstr "Volledige scan"
+
+msgid "Plugin and theme scan"
+msgstr "Plugin- en themascan"
+
+msgid "Available"
+msgstr "Beschikbaar"
+
+msgid "Not yet available"
+msgstr "Nog niet beschikbaar"
+
+msgid "▷ Run file integrity scan now"
+msgstr "▷ Nu bestandscontrole uitvoeren"
+
+msgid "↻ Reset file baseline"
+msgstr "↻ Referentie opnieuw vastleggen"
+
+msgid "Checked files"
+msgstr "Gecontroleerde bestanden"
+
+msgid "Recent scan and file events"
+msgstr "Recente scan- en bestandsmeldingen"
+
+msgid "▤ Event log"
+msgstr "▤ Logboek"
+
+msgid "↓ Export (CSV)"
+msgstr "↓ Exporteren (CSV)"
+
+msgid "Search event log..."
+msgstr "Zoek in logboek..."
+
+msgid "Search event log"
+msgstr "Zoek in logboek"
+
+msgid "Filter severity"
+msgstr "Filter niveau"
+
+msgid "Filter event"
+msgstr "Filter gebeurtenis"
+
+msgid "All severity levels"
+msgstr "Alle niveaus"
+
+msgid "All events"
+msgstr "Alle gebeurtenissen"
+
+msgid "Login attempts"
+msgstr "Inlogpogingen"
+
+msgid "Administrators"
+msgstr "Beheerders"
+
+msgid "Files"
+msgstr "Bestanden"
+
+msgid "Test notifications"
+msgstr "Testmeldingen"
+
+msgid "Date:"
+msgstr "Datum:"
+
+msgid "Details:"
+msgstr "Details:"
+
+msgid "Advice:"
+msgstr "Advies:"
+
+msgid "📖 Help &amp; guidance"
+msgstr "📖 Handleiding &amp; Uitleg"
+
+msgid "Search help"
+msgstr "Zoek in de handleiding"
+
+msgid "Access denied."
+msgstr "Geen toegang."
+
+msgid "Welcome to your security monitor."
+msgstr "Welkom bij je beveiligingsmonitor."
+
+msgid "What does the plugin do?"
+msgstr "Wat doet de plugin?"
+
+msgid "Default settings"
+msgstr "Standaardinstellingen"
+
+msgid "Go to security dashboard"
+msgstr "Naar beveiligingsdashboard"
+
+msgid "Login activity"
+msgstr "Inlogactiviteit"
+
+msgid "Administrator change"
+msgstr "Beheerderswijziging"
+
+msgid "Scan completed"
+msgstr "Scan uitgevoerd"
+
+msgid "Update recorded"
+msgstr "Update geregistreerd"
+
+msgid "Test notification"
+msgstr "Testmelding"
+
+msgid "Event"
+msgstr "Gebeurtenis"
+
+msgid "Selected core-file scan completed"
+msgstr "Controle van geselecteerde kernbestanden voltooid"
+
+msgid "File baseline reset by an administrator"
+msgstr "Referentie voor bestanden opnieuw ingesteld door beheerder"
+
+msgid "Initial file baseline created"
+msgstr "Eerste referentie voor kernbestanden aangemaakt"
+
+msgid "No critical events in the retained log."
+msgstr "Geen als kritiek ingedeelde gebeurtenissen in het bewaarde logboek."
+
+msgid ""
+"This does not guarantee website security. The plugin checks selected "
+"components only."
+msgstr ""
+"Dit is geen garantie dat de website veilig is. De plugin controleert "
+"alleen ingestelde onderdelen."
+
+msgid "No events have been recorded yet."
+msgstr "Er zijn nog geen gebeurtenissen geregistreerd."
+
+msgid "No scan event has been recorded yet."
+msgstr "Er is nog geen scanmelding opgeslagen."
+
+msgid "Changes are applied only after saving."
+msgstr "Wijzigingen worden pas toegepast na opslaan."
+
+msgid "Check changes to selected WordPress core files."
+msgstr "Controleer wijzigingen in geselecteerde WordPress-kernbestanden."
+
+msgid "No scan events have been recorded yet."
+msgstr "Er zijn nog geen scanmeldingen opgeslagen."
+
+msgid "Details and filters are available in the Event log tab."
+msgstr "Details en filters vind je in het tabblad Logboek."
+
+msgid "Settings categories"
+msgstr "Instellingencategorieën"
+
+msgid ""
+"UVIAR Security detects and alerts. The plugin does not block visitors or "
+"repair files."
+msgstr ""
+"UVIAR Security signaleert en waarschuwt. De plugin blokkeert geen "
+"bezoekers en herstelt geen bestanden."
+
+msgid "The security monitor is active while the WordPress plugin is enabled."
+msgstr ""
+"De beveiligingsmonitor is actief zolang de WordPress-plugin geactiveerd "
+"is."
+
+msgid ""
+"No artificial security score: the current version has no configurable "
+"scan profiles."
+msgstr ""
+"Geen fictieve beveiligingsscore: de huidige versie heeft geen instelbare "
+"scanprofielen."
+
+msgid ""
+"The current dashboard components are fixed. Customizable widgets may be "
+"added later."
+msgstr ""
+"De huidige dashboardonderdelen zijn vast ingesteld. Aanpasbare widgets "
+"kunnen later worden toegevoegd."
+
+msgid "Configure when failed login alerts are sent. No accounts are blocked."
+msgstr ""
+"Stel in wanneer een waarschuwing voor mislukte inlogpogingen wordt "
+"verstuurd. Er worden geen accounts geblokkeerd."
+
+msgid "The number of failed login attempts before a threshold alert can occur."
+msgstr "Het aantal mislukte inlogpogingen voordat een drempelmelding kan ontstaan."
+
+msgid "Failed login attempts are counted within this period."
+msgstr "Binnen deze periode worden de mislukte inlogpogingen geteld."
+
+msgid "Limits repeated alerts; does not block login attempts."
+msgstr "Beperkt herhaalde meldingen; blokkeert geen inlogpogingen."
+
+msgid "From 1 to 60 minutes."
+msgstr "Van 1 tot 60 minuten."
+
+msgid ""
+"The plugin records relevant administrator changes. User permissions are "
+"not changed automatically."
+msgstr ""
+"De plugin registreert relevante beheerderswijzigingen. Er worden geen "
+"gebruikersrechten automatisch aangepast."
+
+msgid ""
+"Four selected WordPress core files are checked for changes. This is not a"
+" full malware scan."
+msgstr ""
+"Vier geselecteerde WordPress-kernbestanden worden op wijzigingen "
+"gecontroleerd. Dit is geen volledige malwarescan."
+
+msgid "Selected core files"
+msgstr "Geselecteerde kernbestanden"
+
+msgid "● Scheduled"
+msgstr "● Ingepland"
+
+msgid "⚠ Not scheduled"
+msgstr "⚠ Niet ingepland"
+
+msgid "Automatic file check"
+msgstr "Automatische bestandscontrole"
+
+msgid "Daily check of selected core files."
+msgstr "Dagelijkse controle van de geselecteerde kernbestanden."
+
+msgid "✉ Notifications"
+msgstr "✉ Meldingen"
+
+msgid "Email alerts"
+msgstr "E-mailwaarschuwingen"
+
+msgid "☷ Event log"
+msgstr "☷ Logboek"
+
+msgid "Retention period"
+msgstr "Bewaartermijn"
+
+msgid "30 days"
+msgstr "30 dagen"
+
+msgid "Maximum number of events"
+msgstr "Maximaal aantal gebeurtenissen"
+
+msgid "Older events are removed automatically."
+msgstr "Oudere gebeurtenissen worden automatisch opgeruimd."
+
+msgid "Log data is automatically limited to keep the database small."
+msgstr "Loggegevens worden automatisch beperkt om de database klein te houden."
+
+msgid "↗ Performance"
+msgstr "↗ Prestaties"
+
+msgid "Last file scan"
+msgstr "Laatste bestandsscan"
+
+msgid "Not measured"
+msgstr "Niet gemeten"
+
+msgid "No performance measurement available yet. Run a manual scan."
+msgstr "Nog geen prestatiemeting beschikbaar. Voer een handmatige scan uit."
+
+msgid "☷ Advanced"
+msgstr "☷ Geavanceerd"
+
+msgid "File monitor · 4 core files"
+msgstr "Bestandsmonitor · 4 kernbestanden"
+
+msgid "Last scan:"
+msgstr "Laatste scan:"
+
+msgid "Baseline created; no comparison yet."
+msgstr "Referentie aangemaakt; nog geen vergelijking."
+
+msgid "Current assessment:"
+msgstr "Huidige beoordeling:"
+
+msgid "Failed login attempt detected; further attempts are summarized"
+msgstr "Mislukte inlogpoging gedetecteerd; verdere pogingen worden samengevat"
+
+msgid "Multiple failed login attempts"
+msgstr "Meerdere mislukte inlogpogingen"
+
+msgid "Administrator account created: user ID "
+msgstr "Beheerdersaccount aangemaakt: gebruiker-ID "
+
+msgid "Administrator privileges granted to user ID "
+msgstr "Beheerdersrechten toegekend aan gebruiker-ID "
+
+msgid "Notification address confirmed."
+msgstr "Meldingsadres bevestigd."
+
+msgid "Confirmation link invalid or expired."
+msgstr "Bevestigingslink ongeldig of verlopen."
+
+msgid "No help found. Try another search term."
+msgstr "Geen uitleg gevonden. Probeer een ander zoekwoord."
+
+msgid "For example: cooldown, WP-Cron..."
+msgstr "Bijvoorbeeld: afkoelperiode, WP-Cron..."
+
+msgid "Getting started"
+msgstr "Starten"
+
+msgid "Scans and absence checks"
+msgstr "Scans en afwezigheidscontrole"
+
+msgid "Performance and advanced settings"
+msgstr "Prestaties en geavanceerd"
+
+msgid "Level"
+msgstr "Niveau"
+
+msgid "Apply"
+msgstr "Toepassen"
+
+#, python-format
+msgid "%s potentially critical events are present in the retained log."
+msgstr "Er zijn %s mogelijk ernstige signalen in het bewaarde logboek."
+
+msgid "A scan event does not mean that all files were checked."
+msgstr "Een scanmelding betekent niet dat alle bestanden zijn gecontroleerd."
+
+msgid "Login monitor"
+msgstr "Inlogmonitor"
+
+msgid "Records failed login attempts"
+msgstr "Registreert mislukte inlogpogingen"
+
+msgid "User monitor"
+msgstr "Gebruikersmonitor"
+
+msgid "Records changes to user permissions"
+msgstr "Registreert wijzigingen in gebruikersrechten"
+
+msgid "Checks selected core files"
+msgstr "Controleert geselecteerde kernbestanden"
+
+msgid "Delivery through WordPress"
+msgstr "Verzending via WordPress"
+
+msgid "On"
+msgstr "Aan"
+
+msgid "Off"
+msgstr "Uit"
+
+msgid "Features report events and do not automatically block or repair anything."
+msgstr ""
+"Functies signaleren gebeurtenissen en blokkeren of herstellen niets "
+"automatisch."
+
+msgid "The file integrity scan starts on the Scans page after your confirmation."
+msgstr "De bestandscontrole wordt gestart op de Scans-pagina na jouw bevestiging."
+
+msgid "Overview of recorded security events on your website."
+msgstr "Overzicht van geregistreerde beveiligingsgebeurtenissen op je website."
+
+msgid "All dates"
+msgstr "Alle datums"
+
+msgid "Last 24 hours"
+msgstr "Laatste 24 uur"
+
+msgid "Last 7 days"
+msgstr "Laatste 7 dagen"
+
+msgid "Last 30 days"
+msgstr "Laatste 30 dagen"
+
+msgid "Filter period"
+msgstr "Filter periode"
+
+msgid "Clear filters"
+msgstr "Filters wissen"
+
+msgid "Clear"
+msgstr "Wissen"
+
+msgid "Date & time"
+msgstr "Datum & tijd"
+
+msgid "Action"
+msgstr "Actie"
+
+msgid "View event details"
+msgstr "Bekijk gebeurtenisdetails"
+
+msgid "View"
+msgstr "Bekijken"
+
+msgid "No events found."
+msgstr "Geen gebeurtenissen gevonden."
+
+msgid "Previous"
+msgstr "Vorige"
+
+msgid "Next"
+msgstr "Volgende"
+
+msgid ""
+"A maximum of 150 events are retained for up to 30 days. Severity levels "
+"are indicators, not confirmation of an attack. IP addresses, passwords, "
+"and raw login names are not stored."
+msgstr ""
+"Maximaal 150 gebeurtenissen worden maximaal 30 dagen bewaard. Niveaus "
+"zijn indicaties, geen bevestiging van een aanval. Er worden geen IP-"
+"adressen, wachtwoorden of ruwe inlognamen opgeslagen."
+
+msgid "Permanently delete all event log data?"
+msgstr "Alle logboekgegevens definitief verwijderen?"
+
+msgid "Clear event log"
+msgstr "Logboek wissen"
+
+msgid "Event details"
+msgstr "Gebeurtenisdetails"
+
+msgid "Close details"
+msgstr "Details sluiten"
+
+msgid "Select an event to view details and advice."
+msgstr "Selecteer een gebeurtenis om details en advies te bekijken."
+
+msgid ""
+"Check whether there was a recent legitimate update or file change. If in "
+"doubt, compare it with a trusted original version. A change does not "
+"automatically mean an attack."
+msgstr ""
+"Controleer of er recent een legitieme update of bestandswijziging is "
+"geweest. Vergelijk bij twijfel met een betrouwbare originele versie. Een "
+"wijziging is niet automatisch een aanval."
+
+msgid ""
+"Check whether the attempts were expected. Use strong, unique passwords "
+"and two-factor authentication."
+msgstr ""
+"Controleer of de pogingen verwacht waren. Gebruik sterke unieke "
+"wachtwoorden en tweestapsverificatie."
+
+msgid "Check in WordPress > Users whether you authorized this change."
+msgstr ""
+"Controleer in WordPress > Gebruikers of deze wijziging door jou is "
+"toegestaan."
+
+msgid ""
+"Check whether the update was expected. A recorded update does not prove "
+"that files are safe."
+msgstr ""
+"Controleer of de update verwacht was. Een geregistreerde update bewijst "
+"niet dat bestanden veilig zijn."
+
+msgid ""
+"This is a recorded event. Review the details and decide whether further "
+"investigation is needed."
+msgstr ""
+"Dit is een geregistreerde gebeurtenis. Bekijk de details en bepaal zelf "
+"of verdere controle nodig is."
+
+msgid "Showing %1$d–%2$d of %3$d"
+msgstr "Toont %1$d–%2$d van %3$d"
+
+msgid "0 events"
+msgstr "0 gebeurtenissen"
+
+msgid "files"
+msgstr "bestanden"
+
+msgid "differences"
+msgstr "afwijkingen"
+
+msgid "Last absence check (historical result):"
+msgstr "Laatste afwezigheidscontrole (historisch resultaat):"
+
+msgid ""
+"The later file integrity scan found 0 differences compared with the "
+"stored baseline. The earlier absence alert remains in the history; this "
+"does not automatically explain the original change."
+msgstr ""
+"De latere bestandscontrole vond 0 afwijkingen ten opzichte van de "
+"opgeslagen referentie. De eerdere afwezigheidsmelding blijft als "
+"geschiedenis bestaan; de oorspronkelijke wijziging is hiermee niet "
+"automatisch verklaard."
+
+msgid ""
+"This is an earlier detection, not proof that the difference is still "
+"present. Run a new file integrity scan and assess the cause."
+msgstr ""
+"Dit is een eerdere detectie, geen bewijs dat de afwijking nog aanwezig "
+"is. Voer een nieuwe bestandscontrole uit en beoordeel de oorzaak."
+
+msgid "Absence check:"
+msgstr "Afwezigheidscontrole:"
+
+msgid "No previous check recorded; first log out explicitly through WordPress."
+msgstr ""
+"Geen eerdere controle geregistreerd; log eerst expliciet uit via "
+"WordPress."
+
+msgid ""
+"Compares the current contents of four important WordPress files with the "
+"previously stored baseline."
+msgstr ""
+"Vergelijkt de huidige inhoud van vier belangrijke WordPress-bestanden met"
+" de eerder opgeslagen referentie."
+
+msgid "A scan of all WordPress, plugin, and theme files is not yet available."
+msgstr ""
+"Een controle van alle WordPress-, plugin- en themabestanden is nog niet "
+"beschikbaar."
+
+msgid "Targeted scanning of plugins and themes is not yet implemented."
+msgstr "Gerichte controle van plugins en thema’s is nog niet geïmplementeerd."
+
+msgid "Only continue if you have checked the files. Save a new baseline?"
+msgstr ""
+"Alleen doorgaan als je de bestanden hebt gecontroleerd. Nieuwe referentie"
+" opslaan?"
+
+msgid "The daily check runs through WP-Cron. The exact time may vary."
+msgstr ""
+"De dagelijkse controle loopt via WP-Cron. Het precieze tijdstip kan "
+"afwijken."
+
+msgid ""
+"This check only detects differences from the baseline. No difference does"
+" not mean that the website is completely secure."
+msgstr ""
+"Deze controle detecteert alleen verschillen met de referentie. Geen "
+"afwijking betekent niet dat de website volledig veilig is."
+
+msgid ""
+"UVIAR Security detects and alerts. The plugin does not repair, block, or "
+"modify website files. New check values are stored only when the baseline "
+"is manually reset."
+msgstr ""
+"UVIAR Security signaleert en waarschuwt. De plugin herstelt, blokkeert of"
+" wijzigt geen websitebestanden. Alleen bij het handmatig vernieuwen van "
+"de referentie worden nieuwe controlewaarden opgeslagen."
+
+msgid ""
+"Explanation: The number of failed login attempts before a threshold alert"
+" can occur."
+msgstr ""
+"Uitleg: Het aantal mislukte inlogpogingen voordat een drempelmelding kan "
+"ontstaan."
+
+msgid "From 2 to 30 failed attempts."
+msgstr "Van 2 tot 30 mislukte pogingen."
+
+msgid "Explanation: Failed login attempts are counted within this period."
+msgstr "Uitleg: Binnen deze periode worden de mislukte inlogpogingen geteld."
+
+msgid "Explanation: Limits repeated alerts; does not block login attempts."
+msgstr "Uitleg: Beperkt herhaalde meldingen; blokkeert geen inlogpogingen."
+
+msgid "Limits repeated alerts, not login attempts."
+msgstr "Beperkt herhaalde waarschuwingen, niet de inlogpogingen."
+
+msgid "The existing user monitor remains active."
+msgstr "De bestaande gebruikersmonitor blijft actief."
+
+msgid "4 files"
+msgstr "4 bestanden"
+
+msgid "Set a new baseline only after reviewing the files."
+msgstr ""
+"Stel alleen een nieuwe referentie in nadat je de bestanden hebt "
+"gecontroleerd."
+
+#, python-format
+msgid "Next scheduled start: %s (WordPress timezone). WP-Cron may run later."
+msgstr ""
+"Volgende geplande start: %s (WordPress-tijdzone). WP-Cron kan later "
+"uitvoeren."
+
+msgid ""
+"No daily WP-Cron task was found. The automatic scan may not run. "
+"Deactivate and reactivate the plugin to restore the schedule."
+msgstr ""
+"Er is geen dagelijkse WP-Cron-taak gevonden. De automatische scan wordt "
+"mogelijk niet uitgevoerd. Deactiveer en activeer de plugin opnieuw om de "
+"planning te herstellen."
+
+msgid ""
+"File checks run daily through WP-Cron. The exact time is not guaranteed "
+"because WP-Cron depends on website activity."
+msgstr ""
+"Bestandscontrole draait dagelijks via WP-Cron. Het exacte tijdstip is "
+"niet gegarandeerd omdat WP-Cron afhankelijk is van websiteactiviteit."
+
+#, python-format
+msgid ""
+"Timezone: %s. For a manual check, use the button at the bottom of this "
+"page."
+msgstr ""
+"Tijdzone: %s. Voor een handmatige controle gebruik je de knop onderaan "
+"deze pagina."
+
+msgid ""
+"Alerts are sent to the verified notification address, or otherwise to the"
+" WordPress administrator address. Delivery is not guaranteed."
+msgstr ""
+"Waarschuwingen gaan naar het geverifieerde meldingsadres, of anders naar "
+"het WordPress-beheeradres. Aflevering is niet gegarandeerd."
+
+msgid ""
+"For suspicious login attempts, administrator changes, and relevant file "
+"changes."
+msgstr ""
+"Bij verdachte inlogpogingen, beheerderswijzigingen en relevante "
+"bestandswijzigingen."
+
+msgid "Notification address"
+msgstr "Meldingsadres"
+
+msgid "Active address:"
+msgstr "Actief adres:"
+
+msgid "Awaiting confirmation:"
+msgstr "Wacht op bevestiging:"
+
+msgid "Check the inbox for this address."
+msgstr "Controleer de inbox van dit adres."
+
+msgid ""
+"A new address becomes active only after confirmation through the link in "
+"the email. Test email is sent to the active address."
+msgstr ""
+"Een nieuw adres wordt pas actief na bevestiging via de link in de e-mail."
+" Testmail gaat naar het actieve adres."
+
+msgid "The event log retains at most this number of events."
+msgstr "Het logboek bewaart maximaal dit aantal meldingen."
+
+msgid "Use the Event log tab to search, export, or clear events."
+msgstr ""
+"Gebruik het tabblad Logboek om gebeurtenissen te zoeken, exporteren of "
+"wissen."
+
+msgid ""
+"The plugin keeps a limited event log and uses WP-Cron for scheduled file "
+"checks."
+msgstr ""
+"De plugin bewaart een begrensd logboek en gebruikt WP-Cron voor de "
+"geplande bestandscontrole."
+
+msgid "Measured at:"
+msgstr "Gemeten op:"
+
+msgid "(WordPress timezone)"
+msgstr "(WordPress-tijdzone)"
+
+msgid "Execution time:"
+msgstr "Uitvoeringstijd:"
+
+msgid "Additional peak memory during the scan:"
+msgstr "Extra piekgeheugen tijdens de scan:"
+
+msgid "Memory difference after completion:"
+msgstr "Geheugenverschil na afloop:"
+
+msgid "decrease"
+msgstr "afname"
+
+msgid "increase or unchanged"
+msgstr "toename of gelijk"
+
+msgid ""
+"Note: peak memory applies to the entire PHP request. A value of 0 does "
+"not mean the scan used no memory. This is not a measurement of total "
+"server load."
+msgstr ""
+"Let op: piekgeheugen geldt voor het hele PHP-verzoek. Een waarde van 0 "
+"betekent niet dat de scan geen geheugen gebruikte. Dit is geen meting van"
+" totale serverbelasting."
+
+msgid ""
+"Sensitive actions require separate confirmation. UVIAR Security never "
+"modifies files automatically."
+msgstr ""
+"Gevoelige acties worden apart bevestigd. UVIAR Security past bestanden "
+"nooit automatisch aan."
+
+msgid ""
+"Resetting the baseline means the current file contents become the new "
+"reference. Do not do this before you have reviewed the changes."
+msgstr ""
+"Referentie opnieuw vastleggen betekent dat de huidige bestandsinhoud als "
+"uitgangspunt wordt genomen. Doe dit niet voordat je wijzigingen hebt "
+"gecontroleerd."
+
+msgid "Continue only if you have reviewed the changes. Reset the baseline?"
+msgstr ""
+"Alleen doorgaan als je de wijzigingen hebt gecontroleerd. Referentie "
+"opnieuw vastleggen?"
+
+msgid ""
+"I have reviewed the files and understand that the current contents will "
+"become the new baseline."
+msgstr ""
+"Ik heb de bestanden gecontroleerd en begrijp dat de huidige inhoud de "
+"nieuwe referentie wordt."
+
+msgid "Trust current files / reset baseline"
+msgstr "Huidige bestanden vertrouwen / referentie herstellen"
+
+msgid ""
+"Test email submitted to the mail server. Check spam as well; delivery is "
+"not guaranteed."
+msgstr ""
+"Testmail aangeboden aan de mailserver. Controleer ook spam; aflevering is"
+" niet gegarandeerd."
+
+msgid "WordPress could not submit the test email. Check the mail settings."
+msgstr "WordPress kon de testmail niet aanbieden. Controleer de mailinstellingen."
+
+msgid ""
+"Confirmation email requested. Check the new address and confirm through "
+"the link; until then the old address remains active."
+msgstr ""
+"Bevestigingsmail aangevraagd. Controleer het nieuwe adres en bevestig via"
+" de link; tot die tijd blijft het oude adres actief."
+
+msgid ""
+"The confirmation email could not be submitted to the mail server. The "
+"notification address was not changed."
+msgstr ""
+"Bevestigingsmail kon niet worden aangeboden aan de mailserver. Het "
+"meldingsadres is niet gewijzigd."
+
+msgid "Enter a valid email address."
+msgstr "Vul een geldig e-mailadres in."
+
+msgid "Action completed."
+msgstr "Actie uitgevoerd."
+
+msgid "What does UVIAR Security do?"
+msgstr "Wat doet UVIAR Security?"
+
+msgid ""
+"The plugin records certain login attempts, user events, and changes to "
+"four selected WordPress core files. It detects and alerts, but does not "
+"block accounts or repair files."
+msgstr ""
+"De plugin registreert bepaalde inlogpogingen, gebruikersgebeurtenissen en"
+" wijzigingen aan vier geselecteerde WordPress-kernbestanden. Hij "
+"waarschuwt, maar blokkeert geen accounts en herstelt geen bestanden."
+
+msgid "What does monitor active mean?"
+msgstr "Wat betekent monitor actief?"
+
+msgid ""
+"The plugin is activated. This does not mean that every possible threat is"
+" detected or that every notification will be delivered."
+msgstr ""
+"De plugin is geactiveerd. Dat betekent niet dat elke mogelijke dreiging "
+"wordt herkend of dat alle meldingen worden afgeleverd."
+
+msgid "What is the security level?"
+msgstr "Wat is het beveiligingsniveau?"
+
+msgid ""
+"Default is a description, not a measured security score. There are "
+"currently no configurable scan profiles."
+msgstr ""
+"Standaard is een beschrijving, geen gemeten veiligheidsscore. Er zijn "
+"momenteel geen instelbare scanprofielen."
+
+msgid "What is a failed login attempt?"
+msgstr "Wat is een mislukte inlogpoging?"
+
+msgid ""
+"An attempt to log in where WordPress rejects the credentials that were "
+"entered."
+msgstr ""
+"Een poging om in te loggen waarbij WordPress de ingevoerde gegevens "
+"afwijst."
+
+msgid "What is the alert threshold?"
+msgstr "Wat is de waarschuwingsdrempel?"
+
+msgid ""
+"The number of failed attempts required before a threshold alert can be "
+"triggered. Configurable from 2 to 30."
+msgstr ""
+"Het aantal mislukte pogingen dat nodig is voordat een drempelmelding kan "
+"ontstaan. Instelbaar van 2 tot 30."
+
+msgid "What is the measurement window?"
+msgstr "Wat is de meetperiode?"
+
+msgid ""
+"The time window in which failed attempts are counted. For example, five "
+"attempts within five minutes. Configurable from 1 to 60 minutes."
+msgstr ""
+"Het tijdvenster waarin mislukte pogingen worden geteld. Bijvoorbeeld vijf"
+" pogingen binnen vijf minuten. Instelbaar van 1 tot 60 minuten."
+
+msgid "What is the alert cooldown?"
+msgstr "Wat is de afkoelperiode?"
+
+msgid ""
+"Example: you receive a login alert at 14:00. With a 60-minute cooldown, "
+"repeated alerts of the same type are temporarily limited. From 15:00, a "
+"new alert can be sent if the conditions are met. Login attempts are not "
+"blocked. Configurable from 5 to 1440 minutes."
+msgstr ""
+"Voorbeeld: je ontvangt om 14:00 een inlogwaarschuwing. Bij 60 minuten "
+"afkoeltijd worden herhaalde meldingen van hetzelfde type tijdelijk "
+"beperkt. Vanaf 15:00 kan weer een nieuwe melding volgen als aan de "
+"voorwaarden is voldaan. Inloggen wordt niet geblokkeerd. Instelbaar van 5"
+" tot 1440 minuten."
+
+msgid "Does the plugin block suspicious visitors?"
+msgstr "Blokkeert de plugin verdachte bezoekers?"
+
+msgid ""
+"No. The current version detects and alerts, but does not automatically "
+"block visitors."
+msgstr ""
+"Nee. De huidige versie signaleert en waarschuwt, maar voert geen "
+"automatische blokkade uit."
+
+msgid "What is the administrator monitor?"
+msgstr "Wat is de beheerdersmonitor?"
+
+msgid ""
+"It records relevant changes involving users and administrators. It does "
+"not change user permissions itself."
+msgstr ""
+"Deze registreert relevante wijzigingen aan gebruikers en beheerders. Hij "
+"past gebruikersrechten niet zelf aan."
+
+msgid "What if an unexpected administrator appears?"
+msgstr "Wat als er onverwacht een beheerder verschijnt?"
+
+msgid ""
+"Immediately check the WordPress user list and investigate who created the"
+" account. Change access permissions yourself if necessary."
+msgstr ""
+"Controleer direct de gebruikerslijst van WordPress en onderzoek wie het "
+"account heeft aangemaakt. Wijzig zo nodig zelf de toegangsrechten."
+
+msgid "Which files are checked?"
+msgstr "Welke bestanden worden gecontroleerd?"
+
+msgid ""
+"wp-login.php, wp-settings.php, wp-load.php, and wp-includes/version.php. "
+"These are four selected WordPress core files."
+msgstr ""
+"wp-login.php, wp-settings.php, wp-load.php en wp-includes/version.php. "
+"Dit zijn vier geselecteerde WordPress-kernbestanden."
+
+msgid "What is a file baseline?"
+msgstr "Wat is een bestandsreferentie?"
+
+msgid ""
+"A previously stored reference state used to compare the current file "
+"contents. The initial baseline is not proof that the files are safe."
+msgstr ""
+"Een eerder vastgelegde uitgangssituatie waarmee de huidige bestandsinhoud"
+" wordt vergeleken. De eerste referentie is geen bewijs dat bestanden "
+"veilig zijn."
+
+msgid "What does a difference mean?"
+msgstr "Wat betekent een afwijking?"
+
+msgid ""
+"A selected file has changed or is unavailable. This can also be caused by"
+" a legitimate update. Investigate the cause first."
+msgstr ""
+"Een geselecteerd bestand is gewijzigd of niet beschikbaar. Dat kan ook "
+"door een legitieme update komen. Onderzoek eerst de oorzaak."
+
+msgid "When may I reset the baseline?"
+msgstr "Wanneer mag ik de referentie herstellen?"
+
+msgid ""
+"Only after you have reviewed and trust the current files. Otherwise, you "
+"could record an unwanted change as normal."
+msgstr ""
+"Alleen nadat je de actuele bestanden hebt gecontroleerd en vertrouwt. "
+"Anders kun je een ongewenste wijziging als normaal vastleggen."
+
+msgid "Is this a full malware scan?"
+msgstr "Is dit een volledige malwarescan?"
+
+msgid ""
+"No. The check is limited to four selected core files and can miss other "
+"malicious files."
+msgstr ""
+"Nee. De controle is beperkt tot vier geselecteerde kernbestanden en kan "
+"andere schadelijke bestanden missen."
+
+msgid "What is a manual scan?"
+msgstr "Wat is een handmatige scan?"
+
+msgid "A check that you start yourself using the Scan now button."
+msgstr "Een controle die je zelf start via de knop Nu scannen."
+
+msgid "What is WP-Cron?"
+msgstr "Wat is WP-Cron?"
+
+msgid ""
+"The WordPress task scheduling system. Scheduled tasks are usually "
+"triggered by website traffic, so execution may occur later than planned."
+msgstr ""
+"Het taakplanningssysteem van WordPress. Geplande taken worden doorgaans "
+"gestart door websiteverkeer, waardoor de uitvoering later kan "
+"plaatsvinden dan gepland."
+
+msgid "What is the automatic file check?"
+msgstr "Wat is de automatische bestandscontrole?"
+
+msgid "A scheduled daily check of the selected core files through WP-Cron."
+msgstr ""
+"Een geplande dagelijkse controle van de geselecteerde kernbestanden via "
+"WP-Cron."
+
+msgid "What is an absence check?"
+msgstr "Wat is afwezigheidscontrole?"
+
+msgid ""
+"A check of selected files around a period when an administrator is logged"
+" out. If scheduling the check fails, you should not rely on that check."
+msgstr ""
+"Een controle van geselecteerde bestanden rond een periode waarin een "
+"beheerder is uitgelogd. Een melding dat inplannen niet lukte betekent dat"
+" je niet op die controle kunt vertrouwen."
+
+msgid "When will I receive an email?"
+msgstr "Wanneer krijg ik een e-mail?"
+
+msgid ""
+"When email alerts are enabled and a supported event meets the "
+"notification conditions. Delivery is not guaranteed."
+msgstr ""
+"Als e-mailwaarschuwingen ingeschakeld zijn en een ondersteunde "
+"gebeurtenis de meldingsvoorwaarden bereikt. Bezorging is niet "
+"gegarandeerd."
+
+msgid "Why am I not receiving an email?"
+msgstr "Waarom komt er geen e-mail?"
+
+msgid ""
+"Check whether email alerts are enabled, the notification address is "
+"correct, and the message is not in spam. Use Send test email."
+msgstr ""
+"Controleer of e-mailmeldingen aan staan, het beheeradres klopt en de mail"
+" niet in spam staat. Gebruik Test e-mailverzending."
+
+msgid "What does the test email do?"
+msgstr "Wat doet de testmail?"
+
+msgid ""
+"It tests whether WordPress can submit a test message to the mail server. "
+"It does not prove that every future alert will be delivered."
+msgstr ""
+"Deze test of WordPress een testbericht aan de mailserver kan aanbieden. "
+"Het bewijst niet dat iedere toekomstige melding aankomt."
+
+msgid "What do the severity levels mean?"
+msgstr "Wat betekenen de niveaus?"
+
+msgid ""
+"Information describes a recorded event. Warning requires additional "
+"attention, but does not by itself prove an attack."
+msgstr ""
+"Informatie beschrijft een geregistreerde gebeurtenis. Waarschuwing vraagt"
+" extra aandacht, maar bewijst op zichzelf geen aanval."
+
+msgid "How do I search and filter?"
+msgstr "Hoe zoek en filter ik?"
+
+msgid ""
+"Use the search field and filters for severity, event type, and date. "
+"Select Apply to filter; Clear resets the filters."
+msgstr ""
+"Gebruik het zoekveld en de filters voor niveau, gebeurtenistype en datum."
+" Klik op Toepassen; Wissen zet de filters terug."
+
+msgid "How do I view details?"
+msgstr "Hoe bekijk ik details?"
+
+msgid "Select an event or View to read the recorded explanation and advice."
+msgstr ""
+"Klik op een gebeurtenis of op Bekijken om de geregistreerde toelichting "
+"en het advies te lezen."
+
+msgid "What do 30 days and 150 events mean?"
+msgstr "Wat betekent 30 dagen en 150 gebeurtenissen?"
+
+msgid ""
+"The current event log limits are a maximum of 30 days and a maximum of "
+"150 events. Older records may be removed automatically. Export anything "
+"you want to keep in time."
+msgstr ""
+"De huidige logboeklimieten zijn maximaal 30 dagen en maximaal 150 "
+"gebeurtenissen. Oudere registraties kunnen automatisch verdwijnen. "
+"Exporteer tijdig wat je wilt bewaren."
+
+msgid "How much server load does the plugin cause?"
+msgstr "Hoeveel serverbelasting veroorzaakt de plugin?"
+
+msgid ""
+"No reliable measurement is available yet. The plugin limits the event log"
+" and checks a small selection of files."
+msgstr ""
+"Er is nog geen betrouwbare meting beschikbaar. De plugin beperkt het "
+"logboek en controleert een kleine selectie bestanden."
+
+msgid "What does trust current files mean?"
+msgstr "Wat betekent huidige bestanden vertrouwen?"
+
+msgid ""
+"Example: after a legitimate WordPress update, a checked file may be "
+"different. First investigate whether the change really came from the "
+"update. Only then should you save the current files as the new baseline. "
+"If in doubt, do not do this."
+msgstr ""
+"Voorbeeld: na een legitieme WordPress-update kan een gecontroleerd "
+"bestand anders zijn. Onderzoek eerst of de wijziging echt van de update "
+"komt. Pas daarna kun je de huidige bestanden als nieuwe referentie "
+"vastleggen. Bij twijfel niet doen."
+
+msgid "What should I do about a suspicious change?"
+msgstr "Wat moet ik doen bij een verdachte wijziging?"
+
+msgid ""
+"Check recent updates, review the affected files through a trusted "
+"administration method, and create a backup if necessary. Do not trust the"
+" new baseline until the cause is clear."
+msgstr ""
+"Controleer recente updates, bekijk de betreffende bestanden via een "
+"vertrouwde beheerroute en maak zo nodig een back-up. Vertrouw de nieuwe "
+"referentie niet voordat de oorzaak duidelijk is."
+
+msgid ""
+"Guidance for UVIAR Security features. This plugin detects and alerts; it "
+"does not guarantee complete security."
+msgstr ""
+"Uitleg bij de functies van UVIAR Security. Deze plugin signaleert en "
+"waarschuwt; hij garandeert geen volledige beveiliging."
+
+msgid ""
+"Need more help? Check the event log first, then use the test email or run"
+" a manual scan. An alert is not proof of a hack."
+msgstr ""
+"Kom je er niet uit? Controleer eerst het logboek en gebruik daarna de "
+"testmail of een handmatige scan. Een waarschuwing is geen bewijs van een "
+"hack."
+
+msgid "manual"
+msgstr "handmatig"
+
+msgid "scheduled"
+msgstr "gepland"
+
+msgid ""
+"Selected core-file scan (%1$s) completed: %2$d files checked, %3$d "
+"difference(s)."
+msgstr ""
+"Controle (%1$s) van geselecteerde kernbestanden voltooid: %2$d bestanden "
+"gecontroleerd, %3$d afwijking(en)."
+
+msgid "Test file"
+msgstr "Testbestand"
+
+msgid "WordPress core file"
+msgstr "WordPress-kernbestand"
+
+msgid "%1$s %2$s: %3$s"
+msgstr "%1$s %2$s: %3$s"
+
+#, python-format
+msgid "Previous difference resolved: file matches the baseline again: %s"
+msgstr ""
+"Eerdere afwijking opgelost: bestand komt weer overeen met de referentie: "
+"%s"
+
+msgid ""
+"Checked file contents trusted by administrator as the new baseline; "
+"previous differences accepted."
+msgstr ""
+"Gecontroleerde bestandsinhoud door beheerder vertrouwd als nieuwe "
+"referentie; eerdere afwijkingen geaccepteerd."
+
+msgid "Failed login threshold reached: %1$d within %2$d minutes"
+msgstr "Drempel voor mislukte inlogpogingen bereikt: %1$d binnen %2$d minuten"
+
+#, python-format
+msgid "Administrator account created: user ID %d"
+msgstr "Beheerdersaccount aangemaakt: gebruikers-ID %d"
+
+#, python-format
+msgid "Administrator privileges granted to user ID %d"
+msgstr "Beheerdersrechten toegekend aan gebruikers-ID %d"
+
+msgid "Security alert email address verified and changed."
+msgstr "E-mailadres voor beveiligingsmeldingen geverifieerd en gewijzigd."
+
+msgid "Unverified alert email change cancelled; active address unchanged."
+msgstr ""
+"Onbevestigde wijziging van meldingsadres geannuleerd; actief adres "
+"ongewijzigd."
+
+msgid ""
+"Initial baseline created from current files; this does not confirm that "
+"these files are safe."
+msgstr ""
+"Eerste referentie aangemaakt op basis van huidige bestanden; dit "
+"bevestigt niet dat deze bestanden veilig zijn."
+
+#, python-format
+msgid ""
+"Initial baseline created from current files (%s); this is not proof that "
+"they are safe. No comparison was performed yet."
+msgstr ""
+"Eerste referentie aangemaakt uit de huidige bestanden (%s); dit is geen "
+"bewijs dat ze veilig zijn. Nog geen vergelijking uitgevoerd."
+
+msgid "Absence check failed: starting baseline is missing."
+msgstr "Afwezigheidscontrole mislukt: beginmeting ontbreekt."
+
+msgid "Messages"
+msgstr "Berichten"
+
+msgid "Messages from UVIAR"
+msgstr "Berichten van UVIAR"
+
+msgid "Product updates, maintenance notices and important security announcements."
+msgstr "Productupdates, onderhoudsberichten en belangrijke beveiligingsmeldingen."
+
+msgid "Not connected yet"
+msgstr "Nog niet verbonden"
+
+msgid ""
+"Message delivery is not available in this test version. No connection to "
+"UVIAR has been made."
+msgstr ""
+"Het ontvangen van berichten is nog niet beschikbaar in deze testversie. "
+"Er is geen verbinding met UVIAR gemaakt."
+
+msgid "No messages available"
+msgstr "Geen berichten beschikbaar"
+
+msgid "Enabled"
+msgstr "Ingeschakeld"
+
+msgid ""
+"Optional connection to uviar.net over HTTPS. The server receives the "
+"request IP address and a generic user agent. No site URL, account details"
+" or scan results are sent. Messages are checked when an administrator "
+"opens this dashboard, at most once every 15 minutes automatically."
+msgstr ""
+"Optionele HTTPS-verbinding met uviar.net. De server ontvangt het IP-adres"
+" van het verzoek en een algemene user-agent. Er worden geen website-URL, "
+"accountgegevens of scanresultaten verzonden. Berichten worden automatisch"
+" gecontroleerd bij het openen van dit dashboard door een beheerder, "
+"maximaal eenmaal per 15 minuten."
+
+msgid "Enable message connection"
+msgstr "Berichtenverbinding inschakelen"
+
+msgid "Disconnect"
+msgstr "Verbinding verbreken"
+
+msgid "Refresh messages"
+msgstr "Berichten vernieuwen"
+
+msgid "Mark all as read"
+msgstr "Alles als gelezen markeren"
+
+msgid "Connection failed. Previously received messages may be outdated."
+msgstr "Verbinding mislukt. Eerder ontvangen berichten kunnen verouderd zijn."
+
+msgid "Info"
+msgstr "Info"
+
+msgid "New"
+msgstr "Nieuw"
+
+msgid "Back to messages"
+msgstr "Terug naar berichten"
+
+msgid "Connection settings"
+msgstr "Verbindingsinstellingen"
+
+msgid "Inbox"
+msgstr "Inbox"
+
+msgid ""
+"At least %1$d failed logins within %2$d minutes. Review the event log. "
+"Failed attempts do not prove a breach."
+msgstr ""
+"Minstens %1$d mislukte inlogpogingen binnen %2$d minuten. Bekijk het "
+"logboek. Mislukte pogingen bewijzen geen inbraak."
+
+msgid ""
+"Source %1$s: %2$d failed attempts within %3$d minutes; %4$d in 10 "
+"seconds; %5$d distinct login identifiers. %6$s"
+msgstr ""
+"Bron %1$s: %2$d mislukte pogingen binnen %3$d minuten; %4$d in 10 "
+"seconden; %5$d verschillende inlognamen. %6$s"
+
+msgid "Possible automation; investigate."
+msgstr "Mogelijk geautomatiseerd; onderzoek dit."
+
+msgid "Repeated failures; origin uncertain."
+msgstr "Herhaalde mislukte pogingen; herkomst onzeker."
+
+msgid "Limited activity; origin uncertain."
+msgstr "Beperkte activiteit; herkomst onzeker."
+
+msgid ""
+"Successful login after %1$d recent failures from source %2$s. Verify "
+"whether this was expected."
+msgstr ""
+"Geslaagde login na %1$d recente mislukte pogingen vanaf bron %2$s. "
+"Controleer of dit verwacht was."
+
+msgid "Suspicious login activity"
+msgstr "Verdachte inlogactiviteit"
+
+msgid ""
+"Source %1$s: %2$d failed attempts within %3$d minutes, %4$d distinct "
+"login identifiers. Possible automation, not proof of a breach. Review the"
+" event log."
+msgstr ""
+"Bron %1$s: %2$d mislukte pogingen binnen %3$d minuten, %4$d verschillende"
+" inlognamen. Mogelijk geautomatiseerd; geen bewijs van inbraak. Bekijk "
+"het logboek."
+
+msgid "High priority: successful login after failed attempts"
+msgstr "Hoge prioriteit: geslaagde login na mislukte pogingen"
+
+msgid ""
+"A successful login followed %1$d recent failed attempts from source %2$s."
+" Verify whether this login was expected. If not, review the account and "
+"revoke its sessions, change its password and enable two-factor "
+"authentication. This is not proof of a breach."
+msgstr ""
+"Na %1$d recente mislukte pogingen vanaf bron %2$s is succesvol ingelogd. "
+"Controleer of dit verwacht was. Zo niet, controleer het account, beëindig"
+" de sessies, wijzig het wachtwoord en schakel tweestapsverificatie in. "
+"Dit is geen bewijs van inbraak."
+
+msgid "This plugin only records activity; it does not block anything."
+msgstr "Deze plugin registreert alleen; hij blokkeert niets."
+
+msgid "Website:"
+msgstr "Website:"
+
+msgid "Sustained failed login activity"
+msgstr "Aanhoudende mislukte inlogpogingen"
+
+msgid "Email for repeated failed logins"
+msgstr "E-mail bij herhaalde mislukte inlogpogingen"
+
+msgid ""
+"Optional threshold alerts. Sustained activity and successful logins after"
+" suspicious attempts still trigger alerts when general email alerts are "
+"enabled. Possible automation alone does not trigger an email."
+msgstr ""
+"Optionele drempelmeldingen. Aanhoudende activiteit en geslaagde logins na"
+" verdachte pogingen blijven meldingen geven als algemene e-mailmeldingen "
+"zijn ingeschakeld. Vermoedelijk botgedrag op zichzelf leidt niet tot een "
+"e-mail."
+
+#, python-format
+msgid "Longest remaining login alert cooldown: %d minutes (at page load)."
+msgstr ""
+"Langste resterende afkoeltijd voor inlogmeldingen: %d minuten (bij laden "
+"van de pagina)."
+
+msgid "No active login alert cooldown."
+msgstr "Geen actieve afkoelperiode voor inlogmeldingen."
+
+msgid "Privacy policy"
+msgstr "Privacybeleid"
+
+msgid "Service terms"
+msgstr "Servicevoorwaarden"
+

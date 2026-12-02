@@ -4,7 +4,7 @@ Tags: security, monitoring, login, file integrity
 Requires at least: 5.8
 Tested up to: 7.1
 Requires PHP: 7.4
-Stable tag: 1.0.3
+Stable tag: 1.1.0
 License: GPLv2 or later
 License URI: https://www.gnu.org/licenses/gpl-2.0.html
 
@@ -48,9 +48,25 @@ Four fixed WordPress core files. A full scan of WordPress, themes, and plugins i
 Yes. WP-Cron depends on site activity or an external trigger. The scheduled time is not a guaranteed execution time.
 
 == Privacy ==
-The plugin does not store login passwords or IP addresses for failed login events. Log entries may contain timestamps and WordPress administrator user IDs. If email alerts are enabled, messages are sent to the configured, verified alert email address (or the WordPress administration email address if no custom address is configured). No external UVIAR API is used for scans or reports.
+The plugin does not store login passwords, raw IP addresses or raw attempted login names. It stores locally keyed fingerprints of source addresses and attempted identifiers for short-window behavioral analysis (up to 200 sources; expired state is pruned on activity or daily cron). Log entries contain a shortened source fingerprint and aggregate counts. Shared IP addresses, proxies and distributed attacks limit accuracy. No classification proves automation or compromise. Log entries may contain timestamps and WordPress administrator user IDs. If email alerts are enabled, messages are sent to the configured, verified alert email address (or the WordPress administration email address if no custom address is configured). No external UVIAR API is used for scans or reports.
+
+== External service: UVIAR Messages ==
+Optional UVIAR messages: with explicit administrator consent, the dashboard requests https://uviar.net/wp-json/uviar/v1/messages/security over HTTPS. The server receives the request IP and generic user agent; no site URL, account details or scan results are sent. Disable the connection in Messages at any time. No account is required. The service provides plugin-related messages and is disabled by default. Automatic checks occur when an administrator opens the dashboard, at most once every 15 minutes.
+
+Service endpoint: https://uviar.net/wp-json/uviar/v1/messages/security
+
+Privacy policy and service terms: https://uviar.net/privacy.html
 
 == Changelog ==
+
+= 1.1.0 =
+* Improved login behavior monitoring, grouped source events and successful-login correlation.
+* Added configurable login alert cooldowns and separate notification controls.
+* Improved mobile logbook filters, dashboard layout and severity labels.
+* Added English interface and bundled Dutch translations.
+* Added optional, consent-based UVIAR messages.
+* Improved output escaping and translation compatibility.
+
 = 1.0.3 =
 * Fixes the file baseline reset button overflowing its settings panel on narrow screens.
 
@@ -75,6 +91,9 @@ The plugin does not store login passwords or IP addresses for failed login event
 * Removes the temporary test mode.
 
 == Upgrade Notice ==
+= 1.1.0 =
+Improved monitoring, notification controls and translations. Existing settings and logs are preserved when updating from 1.0.3.
+
 = 1.0.0 =
 Initial release candidate. Existing settings and logs are preserved.
 

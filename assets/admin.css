@@ -71,3 +71,34 @@
     height: auto;
     line-height: 1.5;
 }
+
+/* Compact logbook layout on mobile. */
+@media (max-width: 782px) {
+    .uviar-security-wrap .uvlog .uvlog-filters { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 7px; }
+    .uviar-security-wrap .uvlog .uvlog-filters > input[type="hidden"] { display: none; }
+    .uviar-security-wrap .uvlog .uvlog-filters > :not([type="hidden"]) { box-sizing: border-box; width: 100%; min-width: 0; max-width: 100%; margin: 0; font-size: 11px; padding: 6px; }
+    .uviar-security-wrap .uvlog .uvlog-filters select { padding-right: 18px; }
+    .uviar-security-wrap .uvlog .uvlog-tablewrap { overflow-x: visible; }
+    .uviar-security-wrap .uvlog .uvlog-table { display: table; min-width: 0; width: 100%; table-layout: fixed; }
+    .uviar-security-wrap .uvlog .uvlog-table th:nth-child(n+4), .uviar-security-wrap .uvlog .uvlog-table td:nth-child(n+4) { display: none; }
+    .uviar-security-wrap .uvlog .uvlog-table th, .uviar-security-wrap .uvlog .uvlog-table td { padding: 9px 3px; font-size: 11px; overflow-wrap: anywhere; }
+    .uviar-security-wrap .uvlog .uvlog-table th:first-child { width: 29%; }
+    .uviar-security-wrap .uvlog .uvlog-table th:nth-child(2) { width: 33%; }
+    .uviar-security-wrap .uvlog .uvlog-table th:nth-child(3) { width: 38%; }
+    .uviar-security-wrap .uvlog .uvlog-table td:first-child { white-space: normal; }
+    .uviar-security-wrap .uvlog .uvlog-table td:first-child time { display: block; }
+    .uviar-security-wrap .uvlog .uvlog-table td:first-child time span { display: block; }
+    .uviar-security-wrap .uvlog .uvlog-pill { padding: 5px 3px; font-size: 10px; white-space: nowrap; overflow-wrap: normal; }
+    .uviar-security-wrap .uvlog .uvlog-bottom { flex-wrap: wrap; }
+}
+
+.uvmessages-header{display:flex;align-items:flex-start;justify-content:space-between;gap:14px;flex-wrap:wrap;background:#171b23;border:1px solid #69552c;border-radius:10px;padding:20px;color:#e9edf5}.uvmessages-header h2{color:#e8cf95;margin:0 0 8px}.uvmessages-header p{color:#d6dce5;margin:0}.uvmessages-status{background:#302a20;color:#f1d18a;border:1px solid #69552c;border-radius:20px;padding:6px 12px;font-size:12px}.uvmessages-empty{text-align:center;background:#171b23;border:1px solid #3d4755;border-radius:10px;margin-top:14px;padding:36px 16px;color:#e9edf5}.uvmessages-empty .dashicons{font-size:38px;width:38px;height:38px;color:#d6b66d}.uvmessages-empty h3{color:#e8cf95}.uvmessages-empty p{color:#d6dce5;max-width:520px;margin:0 auto}.uviar-security-tab[data-uv-tab="messages"] .dashicons{vertical-align:middle;font-size:16px;width:16px;height:16px}
+
+.uvmessage-card{background:#171b23;color:#e9edf5;border:1px solid #3d4755;border-radius:10px;padding:16px;margin-top:12px;overflow-wrap:anywhere}.uvmessage-card h3{color:#e8cf95;margin:8px 0}.uvmessage-card p{color:#e9edf5}.uvmessage-card form{display:flex;gap:8px;flex-wrap:wrap}.uvmessage-info{border-left:4px solid #3488e8}.uvmessage-warning{border-left:4px solid #e6a23c}.uvmessage-critical{border-left:4px solid #e54b4b}.uvmessage-badge{background:#b32d2e;color:white;border-radius:12px;padding:2px 7px;font-size:12px}
+
+.uvmessage-row{padding:0!important}.uvmessage-open{display:flex;align-items:center;gap:12px;width:100%;padding:16px;border:0;background:transparent;color:inherit;text-align:left;cursor:pointer;font:inherit}.uvmessage-open:hover{background:rgba(180,150,60,.09)}.uvmessage-open:focus-visible{outline:2px solid #d4af37;outline-offset:-3px}.uvmessage-title{flex:1;min-width:0;overflow-wrap:anywhere;font-weight:400}.uvmessage-open.is-unread .uvmessage-title{font-weight:700}.uvmessage-title small{display:block;font-weight:400;margin-top:5px}.uvmessage-detail p{overflow-wrap:anywhere;white-space:normal;line-height:1.7}.uvmessage-back{margin-bottom:12px!important}
+
+/* Compact messages inbox. */
+.uvmessages .uvmessage-shell{position:relative;display:block;padding:16px 54px 16px 16px}.uvmessage-headline h2{margin:0 0 7px!important;font-size:19px}.uvmessage-statusline{display:flex;align-items:center;gap:6px;color:#d6dce5;font-size:13px}.uvmessage-statusline .dashicons-yes-alt{color:#70d59b}.uvmessage-settings summary{position:absolute;top:10px;right:10px;list-style:none;cursor:pointer;color:#e8cf95;width:40px;height:40px;display:grid;place-items:center;border-radius:6px}.uvmessage-settings summary::-webkit-details-marker{display:none}.uvmessage-settings summary:focus-visible,.uvmessage-iconbutton:focus-visible,.uvmessage-readall button:focus-visible{outline:2px solid #d4af37;outline-offset:2px}.uvmessage-settings-content{margin-top:12px;padding-top:12px;border-top:1px solid #3d4755}.uvmessage-settings-content p{margin:0 0 12px!important;line-height:1.55}.uvmessage-settings-content .button{white-space:normal;height:auto;max-width:100%}.uvmessage-toolbar{display:flex;align-items:center;justify-content:space-between;margin:12px 0 4px;padding:0 4px}.uvmessage-toolbar h3{margin:0;font-size:17px}.uvmessage-toolbar form{margin:0!important}.uvmessage-iconbutton{display:grid;place-items:center;width:40px;height:40px;border:1px solid #69552c;border-radius:8px;background:#171b23;color:#e8cf95;cursor:pointer}.uvmessages .uvmessage-row{margin-top:7px}.uvmessages .uvmessage-open{padding:12px;min-height:60px}.uvmessages .uvmessage-open.is-unread{background:rgba(212,175,55,.07)}.uvmessages .uvmessage-open.is-unread .uvmessage-title{font-weight:700;color:#f5e3b8}.uvmessage-readall{text-align:center;margin:12px 0!important}.uvmessage-readall button{border:0;background:none;color:inherit;text-decoration:underline;cursor:pointer;padding:8px;font-size:12px}.uvmessages .uvmessages-empty{margin-top:7px;padding:20px 12px}.uvmessage-settings[open] summary{background:#302a20}
+
+.uvmessages .uvmessage-legal a { color: #e6ca82; text-decoration: underline; }

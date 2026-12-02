@@ -61,7 +61,8 @@
         })
     }
     var params = new URLSearchParams(window.location.search);
-    if(params.has("uvlog_active") || params.has("uviar_filter"))activate("events");
+    if(params.has("uvmessages"))activate("messages");
+    else if(params.has("uvlog_active") || params.has("uviar_filter"))activate("events");
     else if(params.has("uviar_notice")) {
         var n = params.get("uviar_notice");
         if(n === "scanned")activate("scans");
@@ -90,7 +91,7 @@
             r.hidden = false;
             r.style.display = "table-row"
         });
-        root.querySelector("#uvlog-count").textContent = visible.length ? "Toont " + (page*perPage + 1) + "–" + Math.min((page + 1)*perPage, visible.length) + " van " + visible.length: "0 gebeurtenissen";
+        root.querySelector("#uvlog-count").textContent = visible.length ? (uviarSecurityI18n.showing || "Showing %1$d–%2$d of %3$d").replace("%1$d", page*perPage + 1).replace("%2$d", Math.min((page + 1)*perPage, visible.length)).replace("%3$d", visible.length) : (uviarSecurityI18n.no_events || "0 events");
         root.querySelector("#uvlog-page").textContent = (page + 1) + " / " + Math.max(1, Math.ceil(visible.length/perPage));
         root.querySelector("#uvlog-empty").hidden = visible.length !== 0;
         root.querySelector("#uvlog-prev").disabled = page === 0;
@@ -105,7 +106,7 @@
         update()
     });
     root.querySelector("#uvlog-export").addEventListener("click", function() {
-        var cols = [["Datum & tijd", "Niveau", "Gebeurtenis", "Details"]].concat(visible.map(function(r) {
+        var cols = [[uviarSecurityI18n.csv_date_time || "Date & time", uviarSecurityI18n.csv_level || "Level", uviarSecurityI18n.csv_event || "Event", uviarSecurityI18n.csv_details || "Details"]].concat(visible.map(function(r) {
             var e = events[Number(r.dataset.uvIndex)];
             return[e.time, e.level, e.type, e.message]
         }));
